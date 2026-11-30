@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-- 🏫 Building **SchoolHub**, a multi-tenant school management platform (web + mobile) for schools in Ghana
+- 🏫 Building **SchoolHub**, a multi-tenant school management platform (web + mobile + dektop) for schools in Ghana
 - 🏢 Founder of **Andrews Tech Solutions**
 - 🔐 CEH v12 (2023) · Huawei HCIA Routing & Switching
 - 🎓 BSc Computer Engineering, KNUST
